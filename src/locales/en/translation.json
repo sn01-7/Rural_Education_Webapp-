@@ -1,0 +1,227 @@
+{
+  "app": {
+    "name": "EduLearn",
+    "tagline": "Empowering Rural Education"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "logout": "Logout",
+    "switchStudent": "Switch Student",
+    "leaderboard": "Leaderboard",
+    "shareWithParent": "Share with Parent"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Register",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "grade": "Grade / Class",
+    "schoolName": "School Name",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "registerHere": "Register here",
+    "loginHere": "Login here",
+    "emailPlaceholder": "you@example.com",
+    "passwordPlaceholder": "Min. 8 characters",
+    "namePlaceholder": "Your full name",
+    "role": "I am a",
+    "student": "Student",
+    "teacher": "Teacher",
+    "signingIn": "Signing in...",
+    "registering": "Registering...",
+    "sendResetLink": "Send Reset Link",
+    "sending": "Sending...",
+    "resetPassword": "Reset Password",
+    "resetting": "Resetting...",
+    "resetEmailSent": "If this email is registered, a reset link has been sent.",
+    "resetSuccess": "Password reset successfully! Please log in.",
+    "resetTokenExpired": "Reset link is invalid or expired.",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "passwordMismatch": "Passwords do not match",
+    "backToLogin": "Back to Login"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "myProgress": "My Progress",
+    "videos": "Videos",
+    "leaderboard": "Leaderboard",
+    "streakDays": "day streak",
+    "streakDaysPlural": "day streak",
+    "lowConnectivity": "Low connectivity mode — some features limited",
+    "offline": "You are offline. Showing last saved data.",
+    "motivational": "Keep Learning! 🎓",
+    "motivationalSub": "You're making great progress. Continue your learning journey."
+  },
+  "subjects": {
+    "Mathematics": "Mathematics",
+    "Science": "Science",
+    "English": "English",
+    "Social Studies": "Social Studies",
+    "Hindi": "Hindi",
+    "Kannada": "Kannada",
+    "Tamil": "Tamil",
+    "Telugu": "Telugu"
+  },
+  "progress": {
+    "completed": "Completed",
+    "watched": "Watched",
+    "watchTime": "Watch Time",
+    "subjects": "Total Subjects",
+    "yourSubjects": "Your Subjects",
+    "noProgress": "No progress yet",
+    "startWatching": "Start watching videos to see your subject progress here.",
+    "subjectProgress": "Subject Progress",
+    "overall": "Overall Progress"
+  },
+  "video": {
+    "backToVideos": "Back to Videos",
+    "askDoubt": "Ask a doubt",
+    "completedBadge": "Completed!",
+    "downloading": "Downloading...",
+    "downloaded": "Downloaded",
+    "download": "Download",
+    "remove": "Remove",
+    "play": "Play",
+    "lowQualityMode": "Low quality mode (2G)",
+    "filter": "Filter videos",
+    "board": "Board",
+    "class": "Class",
+    "subject": "Subject",
+    "allBoards": "All Boards",
+    "allClasses": "All Classes"
+  },
+  "assignment": {
+    "assignment": "Assignment",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "submitted": "Submitted",
+    "score": "Score",
+    "feedback": "Feedback",
+    "voiceFeedback": "Teacher's voice feedback",
+    "willSubmitWhenOnline": "Will submit when back online",
+    "alreadySubmitted": "Already submitted",
+    "noAssignment": "No assignment for this video yet."
+  },
+  "aiTutor": {
+    "title": "Ask a Doubt",
+    "placeholder": "Type your question here...",
+    "ask": "Ask",
+    "asking": "Asking...",
+    "you": "You",
+    "tutor": "EduTutor",
+    "offlineNote": "Your question will be answered when you're back online.",
+    "errorNote": "Could not get an answer. Please try again."
+  },
+  "network": {
+    "lowBandwidth": "Low connectivity mode — some features limited",
+    "offline": "You are offline",
+    "backOnline": "You're back online!"
+  },
+  "profile": {
+    "title": "My Profile",
+    "editProfile": "Edit Profile",
+    "saveChanges": "Save Changes",
+    "saving": "Saving...",
+    "shareProgress": "Share Progress with Parent",
+    "linkCopied": "Link copied!",
+    "shareWhatsApp": "Share on WhatsApp",
+    "generateLink": "Generate Link",
+    "generating": "Generating..."
+  },
+  "profileSwitcher": {
+    "title": "Who's learning today?",
+    "loginAs": "Log in as this student",
+    "addProfile": "Add another student",
+    "pinPrompt": "Enter your 4-digit PIN",
+    "pinSetup": "Set a quick PIN for faster switching",
+    "setPIN": "Set PIN",
+    "skip": "Skip for now",
+    "wrongPIN": "Wrong PIN. Try again.",
+    "continue": "Continue"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "rank": "Rank",
+    "student": "Student",
+    "watchTime": "Watch Time",
+    "score": "Score",
+    "thisMonth": "This Month",
+    "noData": "No leaderboard data yet. Start learning!"
+  },
+  "parent": {
+    "title": "Progress Report",
+    "lastActive": "Last Active",
+    "recentScores": "Recent Assignment Scores",
+    "subjectProgress": "Subject Progress",
+    "noData": "No progress data available yet."
+  },
+  "teacher": {
+    "dashboard": "Teacher Dashboard",
+    "uploadVideo": "Upload Video",
+    "students": "Students",
+    "analytics": "Analytics",
+    "recordFeedback": "Record Feedback",
+    "recording": "Recording...",
+    "stopRecording": "Stop Recording",
+    "saveFeedback": "Save Feedback",
+    "saving": "Saving...",
+    "playback": "Preview",
+    "curriculumAlignment": "Curriculum Alignment (optional)",
+    "board": "Board",
+    "class": "Class",
+    "chapter": "Chapter"
+  },
+  "gamification": {
+    "panelLoading": "Loading gamification...",
+    "panelError": "Could not load gamification right now.",
+    "learningStreak": "Learning Streak",
+    "longest": "Longest",
+    "leaderboardRank": "Leaderboard Rank",
+    "outOfStudents": "Out of {{count}} students",
+    "dailyMission": "Daily Mission",
+    "dailyMissionTitle": "Complete 20 minutes of focused learning today",
+    "badges": "Badges",
+    "badge": {
+      "first-steps": {
+        "label": "First Steps",
+        "description": "Complete your first lesson"
+      },
+      "consistency-3": {
+        "label": "3-Day Streak",
+        "description": "Learn 3 days in a row"
+      },
+      "consistency-7": {
+        "label": "7-Day Streak",
+        "description": "Learn 7 days in a row"
+      },
+      "focus-learner": {
+        "label": "Focus Learner",
+        "description": "Study at least 20 minutes today"
+      }
+    },
+    "streakMilestone3": "🔥 3-day streak! Keep going!",
+    "streakMilestone7": "🔥🔥 Amazing! 7-day streak!",
+    "streakMilestone30": "🏆 Incredible! 30-day streak!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "minutes": "min",
+    "hours": "hr",
+    "days": "days",
+    "videos": "Videos",
+    "available_offline": "Available offline",
+    "low_bandwidth_friendly": "Low bandwidth friendly"
+  }
+}

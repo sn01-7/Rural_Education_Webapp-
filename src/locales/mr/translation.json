@@ -1,0 +1,53 @@
+{
+  "app": { "name": "EduLearn", "tagline": "ग्रामीण शिक्षणाला बळकट करणे" },
+  "nav": { "dashboard": "डॅशबोर्ड", "profile": "प्रोफाइल", "logout": "लॉगआउट", "switchStudent": "विद्यार्थी बदला", "leaderboard": "लीडरबोर्ड", "shareWithParent": "पालकांसोबत शेअर करा" },
+  "auth": {
+    "signIn": "साइन इन करा", "signUp": "नोंदणी करा", "email": "ईमेल पत्ता", "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड पुष्टी करा", "name": "पूर्ण नाव", "grade": "इयत्ता", "schoolName": "शाळेचे नाव",
+    "forgotPassword": "पासवर्ड विसरलात?", "noAccount": "खाते नाही?", "haveAccount": "खाते आहे?",
+    "registerHere": "येथे नोंदणी करा", "loginHere": "येथे लॉगिन करा",
+    "emailPlaceholder": "तुमचा@ईमेल.com", "passwordPlaceholder": "किमान 8 अक्षरे", "namePlaceholder": "तुमचे पूर्ण नाव",
+    "role": "मी आहे", "student": "विद्यार्थी", "teacher": "शिक्षक",
+    "signingIn": "साइन इन होत आहे...", "registering": "नोंदणी होत आहे...",
+    "sendResetLink": "रीसेट लिंक पाठवा", "sending": "पाठवत आहे...",
+    "resetPassword": "पासवर्ड रीसेट करा", "resetting": "रीसेट होत आहे...",
+    "resetEmailSent": "हा ईमेल नोंदणीकृत असल्यास, रीसेट लिंक पाठवले गेले आहे.",
+    "resetSuccess": "पासवर्ड यशस्वीरित्या रीसेट झाला! लॉगिन करा.",
+    "resetTokenExpired": "रीसेट लिंक अवैध किंवा कालबाह्य झाला आहे.",
+    "newPassword": "नवीन पासवर्ड", "confirmNewPassword": "नवीन पासवर्ड पुष्टी करा",
+    "passwordMismatch": "पासवर्ड जुळत नाहीत", "backToLogin": "लॉगिनवर परत जा"
+  },
+  "dashboard": { "welcome": "स्वागत आहे", "myProgress": "माझी प्रगती", "videos": "व्हिडिओ", "leaderboard": "लीडरबोर्ड", "streakDays": "दिवसांची स्ट्रीक", "streakDaysPlural": "दिवसांची स्ट्रीक", "lowConnectivity": "कमकुवत कनेक्शन मोड — काही वैशिष्ट्ये मर्यादित", "offline": "तुम्ही ऑफलाईन आहात." },
+  "subjects": { "Mathematics": "गणित", "Science": "विज्ञान", "English": "इंग्रजी", "Social Studies": "समाज अभ्यास", "Hindi": "हिंदी", "Kannada": "कन्नड", "Tamil": "तमिळ", "Telugu": "तेलुगू" },
+  "progress": { "completed": "पूर्ण", "watched": "पाहिले", "watchTime": "पाहण्याचा वेळ", "noProgress": "अद्याप प्रगती नाही. व्हिडिओ पाहणे सुरू करा!", "subjectProgress": "विषय प्रगती", "overall": "एकूण प्रगती" },
+  "video": { "backToVideos": "व्हिडिओवर परत", "askDoubt": "शंका विचारा", "completedBadge": "पूर्ण झाले!", "downloading": "डाउनलोड होत आहे...", "downloaded": "डाउनलोड झाले", "download": "डाउनलोड", "remove": "काढा", "play": "चालवा", "lowQualityMode": "कमी दर्जाचा मोड (2G)", "filter": "व्हिडिओ फिल्टर", "board": "बोर्ड", "class": "इयत्ता", "subject": "विषय", "allBoards": "सर्व बोर्ड", "allClasses": "सर्व इयत्ता" },
+  "assignment": { "assignment": "असाइनमेंट", "submit": "सादर करा", "submitting": "सादर होत आहे...", "submitted": "सादर केले", "score": "गुण", "feedback": "अभिप्राय", "voiceFeedback": "शिक्षकाचा आवाजातील अभिप्राय", "willSubmitWhenOnline": "ऑनलाईन झाल्यावर सादर होईल", "alreadySubmitted": "आधीच सादर केले आहे", "noAssignment": "या व्हिडिओसाठी अद्याप असाइनमेंट नाही." },
+  "aiTutor": { "title": "शंका विचारा", "placeholder": "येथे तुमचा प्रश्न टाइप करा...", "ask": "विचारा", "asking": "विचारत आहे...", "you": "तुम्ही", "tutor": "EduTutor", "offlineNote": "ऑनलाईन झाल्यावर उत्तर मिळेल.", "errorNote": "उत्तर मिळाले नाही. पुन्हा प्रयत्न करा." },
+  "network": { "lowBandwidth": "कमकुवत कनेक्शन — काही वैशिष्ट्ये मर्यादित", "offline": "तुम्ही ऑफलाईन आहात", "backOnline": "तुम्ही पुन्हा ऑनलाईन आहात!" },
+  "profile": { "title": "माझी प्रोफाइल", "editProfile": "प्रोफाइल संपादित करा", "saveChanges": "बदल जतन करा", "saving": "जतन होत आहे...", "shareProgress": "पालकांसोबत प्रगती शेअर करा", "linkCopied": "लिंक कॉपी झाले!", "shareWhatsApp": "WhatsApp वर शेअर करा", "generateLink": "लिंक तयार करा", "generating": "तयार होत आहे..." },
+  "profileSwitcher": { "title": "आज कोण शिकणार?", "loginAs": "या विद्यार्थ्याच्या रूपात लॉगिन", "addProfile": "दुसरा विद्यार्थी जोडा", "pinPrompt": "4-अंकी PIN प्रविष्ट करा", "pinSetup": "जलद स्विचिंगसाठी PIN सेट करा", "setPIN": "PIN सेट करा", "skip": "आत्ता सोडा", "wrongPIN": "चुकीचा PIN. पुन्हा प्रयत्न करा.", "continue": "पुढे जा" },
+  "leaderboard": { "title": "लीडरबोर्ड", "rank": "क्रमांक", "student": "विद्यार्थी", "watchTime": "पाहण्याचा वेळ", "score": "गुण", "thisMonth": "या महिन्यात", "noData": "अद्याप डेटा नाही. शिकणे सुरू करा!" },
+  "parent": { "title": "प्रगती अहवाल", "lastActive": "शेवटचे सक्रिय", "recentScores": "अलीकडील गुण", "subjectProgress": "विषय प्रगती", "noData": "अद्याप डेटा उपलब्ध नाही." },
+  "teacher": { "dashboard": "शिक्षक डॅशबोर्ड", "uploadVideo": "व्हिडिओ अपलोड", "students": "विद्यार्थी", "analytics": "विश्लेषण", "recordFeedback": "अभिप्राय रेकॉर्ड करा", "recording": "रेकॉर्ड होत आहे...", "stopRecording": "रेकॉर्डिंग थांबवा", "saveFeedback": "अभिप्राय जतन करा", "saving": "जतन होत आहे...", "playback": "पूर्वावलोकन", "curriculumAlignment": "अभ्यासक्रम (पर्यायी)", "board": "बोर्ड", "class": "इयत्ता", "chapter": "प्रकरण" },
+  "gamification": {
+    "panelLoading": "गेमिफिकेशन लोड होत आहे...",
+    "panelError": "सध्या गेमिफिकेशन लोड करता आले नाही.",
+    "learningStreak": "लर्निंग स्ट्रीक",
+    "longest": "सर्वाधिक",
+    "leaderboardRank": "लीडरबोर्ड क्रमांक",
+    "outOfStudents": "{{count}} विद्यार्थ्यांपैकी",
+    "dailyMission": "दैनिक मिशन",
+    "dailyMissionTitle": "आज 20 मिनिटे लक्षपूर्वक अभ्यास पूर्ण करा",
+    "badges": "बॅजेस",
+    "badge": {
+      "first-steps": { "label": "पहिले पाऊल", "description": "तुमचा पहिला धडा पूर्ण करा" },
+      "consistency-3": { "label": "3-दिवसांची स्ट्रीक", "description": "सलग 3 दिवस शिका" },
+      "consistency-7": { "label": "7-दिवसांची स्ट्रीक", "description": "सलग 7 दिवस शिका" },
+      "focus-learner": { "label": "फोकस लर्नर", "description": "आज किमान 20 मिनिटे अभ्यास करा" }
+    },
+    "streakMilestone3": "🔥 3 दिवसांची स्ट्रीक! सुरू ठेवा!",
+    "streakMilestone7": "🔥🔥 अप्रतिम! 7 दिवसांची स्ट्रीक!",
+    "streakMilestone30": "🏆 अविश्वसनीय! 30 दिवसांची स्ट्रीक!"
+  },
+  "common": { "loading": "लोड होत आहे...", "error": "काहीतरी चुकले", "retry": "पुन्हा प्रयत्न करा", "cancel": "रद्द करा", "save": "जतन करा", "close": "बंद करा", "back": "मागे", "next": "पुढे", "minutes": "मिनिट", "hours": "तास", "days": "दिवस", "available_offline": "ऑफलाईन उपलब्ध", "low_bandwidth_friendly": "कमी बँडविड्थ अनुकूल" }
+}

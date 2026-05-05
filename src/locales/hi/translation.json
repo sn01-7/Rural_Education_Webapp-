@@ -1,0 +1,221 @@
+{
+  "app": {
+    "name": "EduLearn",
+    "tagline": "ग्रामीण शिक्षा को सशक्त बनाना"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "profile": "प्रोफाइल",
+    "logout": "लॉगआउट",
+    "switchStudent": "छात्र बदलें",
+    "leaderboard": "लीडरबोर्ड",
+    "shareWithParent": "अभिभावक के साथ साझा करें"
+  },
+  "auth": {
+    "signIn": "साइन इन करें",
+    "signUp": "पंजीकरण करें",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड दोबारा दर्ज करें",
+    "name": "पूरा नाम",
+    "grade": "कक्षा",
+    "schoolName": "स्कूल का नाम",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "noAccount": "खाता नहीं है?",
+    "haveAccount": "पहले से खाता है?",
+    "registerHere": "यहाँ पंजीकरण करें",
+    "loginHere": "यहाँ लॉगिन करें",
+    "emailPlaceholder": "आपका@ईमेल.com",
+    "passwordPlaceholder": "न्यूनतम 8 अक्षर",
+    "namePlaceholder": "आपका पूरा नाम",
+    "role": "मैं हूँ",
+    "student": "छात्र",
+    "teacher": "शिक्षक",
+    "signingIn": "साइन इन हो रहे हैं...",
+    "registering": "पंजीकरण हो रहा है...",
+    "sendResetLink": "रीसेट लिंक भेजें",
+    "sending": "भेजा जा रहा है...",
+    "resetPassword": "पासवर्ड रीसेट करें",
+    "resetting": "रीसेट हो रहा है...",
+    "resetEmailSent": "यदि यह ईमेल पंजीकृत है, तो एक रीसेट लिंक भेज दिया गया है।",
+    "resetSuccess": "पासवर्ड सफलतापूर्वक रीसेट हो गया! कृपया लॉगिन करें।",
+    "resetTokenExpired": "रीसेट लिंक अमान्य या समाप्त हो गया है।",
+    "newPassword": "नया पासवर्ड",
+    "confirmNewPassword": "नया पासवर्ड दोबारा दर्ज करें",
+    "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+    "backToLogin": "लॉगिन पर वापस जाएं"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है",
+    "myProgress": "मेरी प्रगति",
+    "videos": "वीडियो",
+    "leaderboard": "लीडरबोर्ड",
+    "streakDays": "दिन की स्ट्रीक",
+    "streakDaysPlural": "दिनों की स्ट्रीक",
+    "lowConnectivity": "कमज़ोर कनेक्शन मोड — कुछ सुविधाएं सीमित हैं",
+    "offline": "आप ऑफलाइन हैं। पिछला सहेजा डेटा दिखाया जा रहा है।"
+  },
+  "subjects": {
+    "Mathematics": "गणित",
+    "Science": "विज्ञान",
+    "English": "अंग्रेज़ी",
+    "Social Studies": "सामाजिक विज्ञान",
+    "Hindi": "हिंदी",
+    "Kannada": "कन्नड़",
+    "Tamil": "तमिल",
+    "Telugu": "तेलुगु"
+  },
+  "progress": {
+    "completed": "पूर्ण",
+    "watched": "देखा गया",
+    "watchTime": "देखने का समय",
+    "noProgress": "अभी तक कोई प्रगति नहीं। वीडियो देखना शुरू करें!",
+    "subjectProgress": "विषय प्रगति",
+    "overall": "कुल प्रगति"
+  },
+  "video": {
+    "backToVideos": "वीडियो पर वापस",
+    "askDoubt": "संदेह पूछें",
+    "completedBadge": "पूरा हो गया!",
+    "downloading": "डाउनलोड हो रहा है...",
+    "downloaded": "डाउनलोड हो गया",
+    "download": "डाउनलोड करें",
+    "remove": "हटाएं",
+    "play": "चलाएं",
+    "lowQualityMode": "कम गुणवत्ता मोड (2G)",
+    "filter": "वीडियो फ़िल्टर करें",
+    "board": "बोर्ड",
+    "class": "कक्षा",
+    "subject": "विषय",
+    "allBoards": "सभी बोर्ड",
+    "allClasses": "सभी कक्षाएं"
+  },
+  "assignment": {
+    "assignment": "असाइनमेंट",
+    "submit": "जमा करें",
+    "submitting": "जमा हो रहा है...",
+    "submitted": "जमा हो गया",
+    "score": "अंक",
+    "feedback": "प्रतिक्रिया",
+    "voiceFeedback": "शिक्षक की आवाज़ में प्रतिक्रिया",
+    "willSubmitWhenOnline": "ऑनलाइन होने पर जमा होगा",
+    "alreadySubmitted": "पहले ही जमा हो चुका है",
+    "noAssignment": "इस वीडियो के लिए अभी कोई असाइनमेंट नहीं है।"
+  },
+  "aiTutor": {
+    "title": "संदेह पूछें",
+    "placeholder": "अपना प्रश्न यहाँ लिखें...",
+    "ask": "पूछें",
+    "asking": "पूछ रहे हैं...",
+    "you": "आप",
+    "tutor": "EduTutor",
+    "offlineNote": "ऑनलाइन होने पर आपके प्रश्न का उत्तर मिलेगा।",
+    "errorNote": "उत्तर नहीं मिल सका। कृपया पुनः प्रयास करें।"
+  },
+  "network": {
+    "lowBandwidth": "कमज़ोर कनेक्शन मोड — कुछ सुविधाएं सीमित हैं",
+    "offline": "आप ऑफलाइन हैं",
+    "backOnline": "आप फिर से ऑनलाइन हैं!"
+  },
+  "profile": {
+    "title": "मेरी प्रोफाइल",
+    "editProfile": "प्रोफाइल संपादित करें",
+    "saveChanges": "बदलाव सहेजें",
+    "saving": "सहेजा जा रहा है...",
+    "shareProgress": "अभिभावक के साथ प्रगति साझा करें",
+    "linkCopied": "लिंक कॉपी हो गया!",
+    "shareWhatsApp": "WhatsApp पर साझा करें",
+    "generateLink": "लिंक बनाएं",
+    "generating": "बन रहा है..."
+  },
+  "profileSwitcher": {
+    "title": "आज कौन पढ़ेगा?",
+    "loginAs": "इस छात्र के रूप में लॉगिन करें",
+    "addProfile": "दूसरा छात्र जोड़ें",
+    "pinPrompt": "अपना 4-अंकीय पिन दर्ज करें",
+    "pinSetup": "तेज़ स्विचिंग के लिए एक पिन सेट करें",
+    "setPIN": "पिन सेट करें",
+    "skip": "अभी के लिए छोड़ें",
+    "wrongPIN": "गलत पिन। पुनः प्रयास करें।",
+    "continue": "जारी रखें"
+  },
+  "leaderboard": {
+    "title": "लीडरबोर्ड",
+    "rank": "रैंक",
+    "student": "छात्र",
+    "watchTime": "देखने का समय",
+    "score": "अंक",
+    "thisMonth": "इस महीने",
+    "noData": "अभी लीडरबोर्ड डेटा नहीं है। सीखना शुरू करें!"
+  },
+  "parent": {
+    "title": "प्रगति रिपोर्ट",
+    "lastActive": "अंतिम सक्रिय",
+    "recentScores": "हाल के असाइनमेंट अंक",
+    "subjectProgress": "विषय प्रगति",
+    "noData": "अभी कोई प्रगति डेटा उपलब्ध नहीं है।"
+  },
+  "teacher": {
+    "dashboard": "शिक्षक डैशबोर्ड",
+    "uploadVideo": "वीडियो अपलोड करें",
+    "students": "छात्र",
+    "analytics": "विश्लेषण",
+    "recordFeedback": "प्रतिक्रिया रिकॉर्ड करें",
+    "recording": "रिकॉर्ड हो रहा है...",
+    "stopRecording": "रिकॉर्डिंग रोकें",
+    "saveFeedback": "प्रतिक्रिया सहेजें",
+    "saving": "सहेजा जा रहा है...",
+    "playback": "पूर्वावलोकन",
+    "curriculumAlignment": "पाठ्यक्रम संरेखण (वैकल्पिक)",
+    "board": "बोर्ड",
+    "class": "कक्षा",
+    "chapter": "अध्याय"
+  },
+  "gamification": {
+    "panelLoading": "गेमिफिकेशन लोड हो रहा है...",
+    "panelError": "अभी गेमिफिकेशन लोड नहीं हो सका।",
+    "learningStreak": "सीखने की स्ट्रीक",
+    "longest": "सबसे लंबी",
+    "leaderboardRank": "लीडरबोर्ड रैंक",
+    "outOfStudents": "{{count}} छात्रों में से",
+    "dailyMission": "दैनिक मिशन",
+    "dailyMissionTitle": "आज 20 मिनट का केंद्रित अध्ययन पूरा करें",
+    "badges": "बैज",
+    "badge": {
+      "first-steps": {
+        "label": "पहला कदम",
+        "description": "अपना पहला पाठ पूरा करें"
+      },
+      "consistency-3": {
+        "label": "3-दिन स्ट्रीक",
+        "description": "लगातार 3 दिन सीखें"
+      },
+      "consistency-7": {
+        "label": "7-दिन स्ट्रीक",
+        "description": "लगातार 7 दिन सीखें"
+      },
+      "focus-learner": {
+        "label": "फोकस लर्नर",
+        "description": "आज कम से कम 20 मिनट पढ़ाई करें"
+      }
+    },
+    "streakMilestone3": "🔥 3 दिनों की स्ट्रीक! जारी रखें!",
+    "streakMilestone7": "🔥🔥 शानदार! 7 दिनों की स्ट्रीक!",
+    "streakMilestone30": "🏆 अद्भुत! 30 दिनों की स्ट्रीक!"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया",
+    "retry": "पुनः प्रयास करें",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "close": "बंद करें",
+    "back": "वापस",
+    "next": "आगे",
+    "minutes": "मिनट",
+    "hours": "घंटे",
+    "days": "दिन",
+    "available_offline": "ऑफलाइन उपलब्ध",
+    "low_bandwidth_friendly": "कम बैंडविड्थ अनुकूल"
+  }
+}

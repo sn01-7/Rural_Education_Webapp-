@@ -1,0 +1,53 @@
+{
+  "app": { "name": "EduLearn", "tagline": "ಗ್ರಾಮೀಣ ಶಿಕ್ಷಣವನ್ನು ಬಲಪಡಿಸುವುದು" },
+  "nav": { "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್", "profile": "ಪ್ರೊಫೈಲ್", "logout": "ಲಾಗ್ ಔಟ್", "switchStudent": "ವಿದ್ಯಾರ್ಥಿ ಬದಲಾಯಿಸಿ", "leaderboard": "ಲೀಡರ್‌ಬೋರ್ಡ್", "shareWithParent": "ಪೋಷಕರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ" },
+  "auth": {
+    "signIn": "ಸೈನ್ ಇನ್ ಮಾಡಿ", "signUp": "ನೋಂದಾಯಿಸಿ", "email": "ಇಮೇಲ್ ವಿಳಾಸ", "password": "ಪಾಸ್‌ವರ್ಡ್",
+    "confirmPassword": "ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ", "name": "ಪೂರ್ಣ ಹೆಸರು", "grade": "ತರಗತಿ", "schoolName": "ಶಾಲೆಯ ಹೆಸರು",
+    "forgotPassword": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿದ್ದೀರಾ?", "noAccount": "ಖಾತೆ ಇಲ್ಲವೇ?", "haveAccount": "ಖಾತೆ ಇದೆಯೇ?",
+    "registerHere": "ಇಲ್ಲಿ ನೋಂದಾಯಿಸಿ", "loginHere": "ಇಲ್ಲಿ ಲಾಗಿನ್ ಮಾಡಿ",
+    "emailPlaceholder": "ನಿಮ್ಮ@ಇಮೇಲ್.com", "passwordPlaceholder": "ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳು", "namePlaceholder": "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು",
+    "role": "ನಾನು", "student": "ವಿದ್ಯಾರ್ಥಿ", "teacher": "ಶಿಕ್ಷಕ",
+    "signingIn": "ಸೈನ್ ಇನ್ ಆಗುತ್ತಿದ್ದೇನೆ...", "registering": "ನೋಂದಾಯಿಸಲಾಗುತ್ತಿದೆ...",
+    "sendResetLink": "ರೀಸೆಟ್ ಲಿಂಕ್ ಕಳುಹಿಸಿ", "sending": "ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...",
+    "resetPassword": "ಪಾಸ್‌ವರ್ಡ್ ರೀಸೆಟ್ ಮಾಡಿ", "resetting": "ರೀಸೆಟ್ ಆಗುತ್ತಿದೆ...",
+    "resetEmailSent": "ಈ ಇಮೇಲ್ ನೋಂದಾಯಿತವಾಗಿದ್ದರೆ, ರೀಸೆಟ್ ಲಿಂಕ್ ಕಳುಹಿಸಲಾಗಿದೆ.",
+    "resetSuccess": "ಪಾಸ್‌ವರ್ಡ್ ರೀಸೆಟ್ ಮಾಡಲಾಗಿದೆ! ದಯವಿಟ್ಟು ಲಾಗಿನ್ ಮಾಡಿ.",
+    "resetTokenExpired": "ರೀಸೆಟ್ ಲಿಂಕ್ ಅಮಾನ್ಯ ಅಥವಾ ಮುಕ್ತಾಯಗೊಂಡಿದೆ.",
+    "newPassword": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್", "confirmNewPassword": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ",
+    "passwordMismatch": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ", "backToLogin": "ಲಾಗಿನ್‌ಗೆ ಹಿಂತಿರುಗಿ"
+  },
+  "dashboard": { "welcome": "ಸ್ವಾಗತ", "myProgress": "ನನ್ನ ಪ್ರಗತಿ", "videos": "ವೀಡಿಯೋಗಳು", "leaderboard": "ಲೀಡರ್‌ಬೋರ್ಡ್", "streakDays": "ದಿನ ಸ್ಟ್ರೀಕ್", "streakDaysPlural": "ದಿನಗಳ ಸ್ಟ್ರೀಕ್", "lowConnectivity": "ಕಡಿಮೆ ಕನೆಕ್ಷನ್ ಮೋಡ್ — ಕೆಲವು ವೈಶಿಷ್ಟ್ಯಗಳು ಸೀಮಿತ", "offline": "ನೀವು ಆಫ್‌ಲೈನ್ ಆಗಿದ್ದೀರಿ." },
+  "subjects": { "Mathematics": "ಗಣಿತ", "Science": "ವಿಜ್ಞಾನ", "English": "ಇಂಗ್ಲಿಷ್", "Social Studies": "ಸಮಾಜ ವಿಜ್ಞಾನ", "Hindi": "ಹಿಂದಿ", "Kannada": "ಕನ್ನಡ", "Tamil": "ತಮಿಳು", "Telugu": "ತೆಲುಗು" },
+  "progress": { "completed": "ಪೂರ್ಣ", "watched": "ನೋಡಲಾಗಿದೆ", "watchTime": "ನೋಡಿದ ಸಮಯ", "noProgress": "ಇನ್ನೂ ಪ್ರಗತಿ ಇಲ್ಲ. ವೀಡಿಯೋ ನೋಡಲು ಪ್ರಾರಂಭಿಸಿ!", "subjectProgress": "ವಿಷಯ ಪ್ರಗತಿ", "overall": "ಒಟ್ಟಾರೆ ಪ್ರಗತಿ" },
+  "video": { "backToVideos": "ವೀಡಿಯೋಗಳಿಗೆ ಹಿಂತಿರುಗಿ", "askDoubt": "ಸಂಶಯ ಕೇಳಿ", "completedBadge": "ಮುಗಿದಿದೆ!", "downloading": "ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ...", "downloaded": "ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ", "download": "ಡೌನ್‌ಲೋಡ್", "remove": "ತೆಗೆದುಹಾಕಿ", "play": "ಪ್ಲೇ", "lowQualityMode": "ಕಡಿಮೆ ಗುಣಮಟ್ಟ (2G)", "filter": "ವೀಡಿಯೋ ಫಿಲ್ಟರ್", "board": "ಬೋರ್ಡ್", "class": "ತರಗತಿ", "subject": "ವಿಷಯ", "allBoards": "ಎಲ್ಲಾ ಬೋರ್ಡ್‌ಗಳು", "allClasses": "ಎಲ್ಲಾ ತರಗತಿಗಳು" },
+  "assignment": { "assignment": "ನಿಯೋಜನೆ", "submit": "ಸಲ್ಲಿಸಿ", "submitting": "ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ...", "submitted": "ಸಲ್ಲಿಸಲಾಗಿದೆ", "score": "ಅಂಕ", "feedback": "ಪ್ರತಿಕ್ರಿಯೆ", "voiceFeedback": "ಶಿಕ್ಷಕರ ಧ್ವನಿ ಪ್ರತಿಕ್ರಿಯೆ", "willSubmitWhenOnline": "ಆನ್‌ಲೈನ್ ಆಗಿದ್ದಾಗ ಸಲ್ಲಿಸಲಾಗುತ್ತದೆ", "alreadySubmitted": "ಈಗಾಗಲೇ ಸಲ್ಲಿಸಲಾಗಿದೆ", "noAssignment": "ಈ ವೀಡಿಯೋಗೆ ಇನ್ನೂ ಯಾವ ನಿಯೋಜನೆ ಇಲ್ಲ." },
+  "aiTutor": { "title": "ಸಂಶಯ ಕೇಳಿ", "placeholder": "ನಿಮ್ಮ ಪ್ರಶ್ನೆ ಇಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ...", "ask": "ಕೇಳಿ", "asking": "ಕೇಳಲಾಗುತ್ತಿದೆ...", "you": "ನೀವು", "tutor": "EduTutor", "offlineNote": "ಆನ್‌ಲೈನ್ ಆಗಿದ್ದಾಗ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಬರುತ್ತದೆ.", "errorNote": "ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ." },
+  "network": { "lowBandwidth": "ಕಡಿಮೆ ಕನೆಕ್ಷನ್ — ಕೆಲವು ವೈಶಿಷ್ಟ್ಯಗಳು ಸೀಮಿತ", "offline": "ನೀವು ಆಫ್‌ಲೈನ್", "backOnline": "ನೀವು ಮತ್ತೆ ಆನ್‌ಲೈನ್!" },
+  "profile": { "title": "ನನ್ನ ಪ್ರೊಫೈಲ್", "editProfile": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ", "saveChanges": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ", "saving": "ಉಳಿಸಲಾಗುತ್ತಿದೆ...", "shareProgress": "ಪೋಷಕರೊಂದಿಗೆ ಪ್ರಗತಿ ಹಂಚಿಕೊಳ್ಳಿ", "linkCopied": "ಲಿಂಕ್ ಕಾಪಿ ಆಗಿದೆ!", "shareWhatsApp": "WhatsApp ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ", "generateLink": "ಲಿಂಕ್ ರಚಿಸಿ", "generating": "ರಚಿಸಲಾಗುತ್ತಿದೆ..." },
+  "profileSwitcher": { "title": "ಇಂದು ಯಾರು ಕಲಿಯುವರು?", "loginAs": "ಈ ವಿದ್ಯಾರ್ಥಿಯಾಗಿ ಲಾಗಿನ್", "addProfile": "ಮತ್ತೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿ ಸೇರಿಸಿ", "pinPrompt": "4-ಅಂಕಿ PIN ನಮೂದಿಸಿ", "pinSetup": "ವೇಗದ ಬದಲಾವಣೆಗಾಗಿ PIN ಹೊಂದಿಸಿ", "setPIN": "PIN ಹೊಂದಿಸಿ", "skip": "ಈಗ ಬಿಡಿ", "wrongPIN": "ತಪ್ಪಾದ PIN. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.", "continue": "ಮುಂದುವರಿಸಿ" },
+  "leaderboard": { "title": "ಲೀಡರ್‌ಬೋರ್ಡ್", "rank": "ಶ್ರೇಣಿ", "student": "ವಿದ್ಯಾರ್ಥಿ", "watchTime": "ನೋಡಿದ ಸಮಯ", "score": "ಅಂಕ", "thisMonth": "ಈ ತಿಂಗಳು", "noData": "ಇನ್ನೂ ಡೇಟಾ ಇಲ್ಲ. ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ!" },
+  "parent": { "title": "ಪ್ರಗತಿ ವರದಿ", "lastActive": "ಕೊನೆಯ ಬಾರಿ ಸಕ್ರಿಯ", "recentScores": "ಇತ್ತೀಚಿನ ಅಂಕಗಳು", "subjectProgress": "ವಿಷಯ ಪ್ರಗತಿ", "noData": "ಇನ್ನೂ ಡೇಟಾ ಇಲ್ಲ." },
+  "teacher": { "dashboard": "ಶಿಕ್ಷಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್", "uploadVideo": "ವೀಡಿಯೋ ಅಪ್‌ಲೋಡ್", "students": "ವಿದ್ಯಾರ್ಥಿಗಳು", "analytics": "ವಿಶ್ಲೇಷಣೆ", "recordFeedback": "ಪ್ರತಿಕ್ರಿಯೆ ರೆಕಾರ್ಡ್", "recording": "ರೆಕಾರ್ಡ್ ಆಗುತ್ತಿದೆ...", "stopRecording": "ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ", "saveFeedback": "ಪ್ರತಿಕ್ರಿಯೆ ಉಳಿಸಿ", "saving": "ಉಳಿಸಲಾಗುತ್ತಿದೆ...", "playback": "ಪೂರ್ವವೀಕ್ಷಣೆ", "curriculumAlignment": "ಪಠ್ಯಕ್ರಮ (ಐಚ್ಛಿಕ)", "board": "ಬೋರ್ಡ್", "class": "ತರಗತಿ", "chapter": "ಅಧ್ಯಾಯ" },
+  "gamification": {
+    "panelLoading": "ಗೇಮಿಫಿಕೇಶನ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "panelError": "ಈಗ ಗೇಮಿಫಿಕೇಶನ್ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "learningStreak": "ಕಲಿಕೆಯ ಸ್ಟ್ರೀಕ್",
+    "longest": "ಅತ್ಯಂತ ದೀರ್ಘ",
+    "leaderboardRank": "ಲೀಡರ್‌ಬೋರ್ಡ್ ಶ್ರೇಣಿ",
+    "outOfStudents": "{{count}} ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ",
+    "dailyMission": "ದಿನದ ಗುರಿ",
+    "dailyMissionTitle": "ಇಂದು 20 ನಿಮಿಷ ಕೇಂದ್ರೀಕೃತ ಅಧ್ಯಯನ ಪೂರ್ಣಗೊಳಿಸಿ",
+    "badges": "ಬ್ಯಾಡ್ಜ್‌ಗಳು",
+    "badge": {
+      "first-steps": { "label": "ಮೊದಲ ಹೆಜ್ಜೆ", "description": "ನಿಮ್ಮ ಮೊದಲ ಪಾಠವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ" },
+      "consistency-3": { "label": "3-ದಿನ ಸ್ಟ್ರೀಕ್", "description": "ಸರದಿ 3 ದಿನ ಕಲಿಯಿರಿ" },
+      "consistency-7": { "label": "7-ದಿನ ಸ್ಟ್ರೀಕ್", "description": "ಸರದಿ 7 ದಿನ ಕಲಿಯಿರಿ" },
+      "focus-learner": { "label": "ಫೋಕಸ್ ಲರ್ನರ್", "description": "ಇಂದು ಕನಿಷ್ಠ 20 ನಿಮಿಷ ಅಧ್ಯಯನ ಮಾಡಿ" }
+    },
+    "streakMilestone3": "🔥 3 ದಿನ ಸ್ಟ್ರೀಕ್! ಮುಂದುವರಿಸಿ!",
+    "streakMilestone7": "🔥🔥 ಅದ್ಭುತ! 7 ದಿನ ಸ್ಟ್ರೀಕ್!",
+    "streakMilestone30": "🏆 ಅಸಾಧಾರಣ! 30 ದಿನ ಸ್ಟ್ರೀಕ್!"
+  },
+  "common": { "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...", "error": "ಏನೋ ತಪ್ಪಾಗಿದೆ", "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ", "cancel": "ರದ್ದು", "save": "ಉಳಿಸಿ", "close": "ಮುಚ್ಚಿ", "back": "ಹಿಂದೆ", "next": "ಮುಂದೆ", "minutes": "ನಿಮಿಷ", "hours": "ತಾಸು", "days": "ದಿನ", "available_offline": "ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಲಭ್ಯ", "low_bandwidth_friendly": "ಕಡಿಮೆ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಅನುಕೂಲ" }
+}

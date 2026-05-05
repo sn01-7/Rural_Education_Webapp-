@@ -1,0 +1,53 @@
+{
+  "app": { "name": "EduLearn", "tagline": "গ্রামীণ শিক্ষাকে শক্তিশালী করা" },
+  "nav": { "dashboard": "ড্যাশবোর্ড", "profile": "প্রোফাইল", "logout": "লগআউট", "switchStudent": "শিক্ষার্থী পরিবর্তন করুন", "leaderboard": "লিডারবোর্ড", "shareWithParent": "অভিভাবকের সাথে শেয়ার করুন" },
+  "auth": {
+    "signIn": "সাইন ইন করুন", "signUp": "নিবন্ধন করুন", "email": "ইমেইল ঠিকানা", "password": "পাসওয়ার্ড",
+    "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন", "name": "পূর্ণ নাম", "grade": "শ্রেণী", "schoolName": "স্কুলের নাম",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?", "noAccount": "অ্যাকাউন্ট নেই?", "haveAccount": "অ্যাকাউন্ট আছে?",
+    "registerHere": "এখানে নিবন্ধন করুন", "loginHere": "এখানে লগইন করুন",
+    "emailPlaceholder": "আপনার@ইমেইল.com", "passwordPlaceholder": "কমপক্ষে ৮ অক্ষর", "namePlaceholder": "আপনার পূর্ণ নাম",
+    "role": "আমি", "student": "শিক্ষার্থী", "teacher": "শিক্ষক",
+    "signingIn": "সাইন ইন হচ্ছে...", "registering": "নিবন্ধন হচ্ছে...",
+    "sendResetLink": "রিসেট লিংক পাঠান", "sending": "পাঠানো হচ্ছে...",
+    "resetPassword": "পাসওয়ার্ড রিসেট করুন", "resetting": "রিসেট হচ্ছে...",
+    "resetEmailSent": "এই ইমেইল নিবন্ধিত হলে একটি রিসেট লিংক পাঠানো হয়েছে।",
+    "resetSuccess": "পাসওয়ার্ড সফলভাবে রিসেট হয়েছে! লগইন করুন।",
+    "resetTokenExpired": "রিসেট লিংকটি অবৈধ বা মেয়াদোত্তীর্ণ।",
+    "newPassword": "নতুন পাসওয়ার্ড", "confirmNewPassword": "নতুন পাসওয়ার্ড নিশ্চিত করুন",
+    "passwordMismatch": "পাসওয়ার্ড মেলেনি", "backToLogin": "লগইনে ফিরুন"
+  },
+  "dashboard": { "welcome": "স্বাগতম", "myProgress": "আমার অগ্রগতি", "videos": "ভিডিও", "leaderboard": "লিডারবোর্ড", "streakDays": "দিনের স্ট্রিক", "streakDaysPlural": "দিনের স্ট্রিক", "lowConnectivity": "কম সংযোগ মোড — কিছু বৈশিষ্ট্য সীমিত", "offline": "আপনি অফলাইন আছেন।" },
+  "subjects": { "Mathematics": "গণিত", "Science": "বিজ্ঞান", "English": "ইংরেজি", "Social Studies": "সামাজিক বিজ্ঞান", "Hindi": "হিন্দি", "Kannada": "কন্নড়", "Tamil": "তামিল", "Telugu": "তেলুগু" },
+  "progress": { "completed": "সম্পন্ন", "watched": "দেখা হয়েছে", "watchTime": "দেখার সময়", "noProgress": "এখনো কোনো অগ্রগতি নেই। ভিডিও দেখা শুরু করুন!", "subjectProgress": "বিষয় অগ্রগতি", "overall": "সামগ্রিক অগ্রগতি" },
+  "video": { "backToVideos": "ভিডিওতে ফিরুন", "askDoubt": "সন্দেহ জিজ্ঞাসা করুন", "completedBadge": "সম্পন্ন!", "downloading": "ডাউনলোড হচ্ছে...", "downloaded": "ডাউনলোড হয়েছে", "download": "ডাউনলোড", "remove": "সরান", "play": "চালান", "lowQualityMode": "কম মানের মোড (2G)", "filter": "ভিডিও ফিল্টার", "board": "বোর্ড", "class": "শ্রেণী", "subject": "বিষয়", "allBoards": "সব বোর্ড", "allClasses": "সব শ্রেণী" },
+  "assignment": { "assignment": "অ্যাসাইনমেন্ট", "submit": "জমা দিন", "submitting": "জমা হচ্ছে...", "submitted": "জমা দেওয়া হয়েছে", "score": "স্কোর", "feedback": "প্রতিক্রিয়া", "voiceFeedback": "শিক্ষকের ভয়েস ফিডব্যাক", "willSubmitWhenOnline": "অনলাইন হলে জমা হবে", "alreadySubmitted": "ইতিমধ্যে জমা দেওয়া হয়েছে", "noAssignment": "এই ভিডিওর জন্য এখনো কোনো অ্যাসাইনমেন্ট নেই।" },
+  "aiTutor": { "title": "সন্দেহ জিজ্ঞাসা করুন", "placeholder": "এখানে আপনার প্রশ্ন টাইপ করুন...", "ask": "জিজ্ঞাসা করুন", "asking": "জিজ্ঞাসা হচ্ছে...", "you": "আপনি", "tutor": "EduTutor", "offlineNote": "অনলাইন হলে উত্তর পাবেন।", "errorNote": "উত্তর পাওয়া যায়নি। আবার চেষ্টা করুন।" },
+  "network": { "lowBandwidth": "কম সংযোগ — কিছু বৈশিষ্ট্য সীমিত", "offline": "আপনি অফলাইন", "backOnline": "আপনি আবার অনলাইন!" },
+  "profile": { "title": "আমার প্রোফাইল", "editProfile": "প্রোফাইল সম্পাদনা করুন", "saveChanges": "পরিবর্তন সংরক্ষণ করুন", "saving": "সংরক্ষণ হচ্ছে...", "shareProgress": "অভিভাবকের সাথে অগ্রগতি শেয়ার করুন", "linkCopied": "লিংক কপি হয়েছে!", "shareWhatsApp": "WhatsApp এ শেয়ার করুন", "generateLink": "লিংক তৈরি করুন", "generating": "তৈরি হচ্ছে..." },
+  "profileSwitcher": { "title": "আজ কে পড়বে?", "loginAs": "এই শিক্ষার্থী হিসেবে লগইন", "addProfile": "আরেকজন শিক্ষার্থী যোগ করুন", "pinPrompt": "৪ সংখ্যার PIN দিন", "pinSetup": "দ্রুত স্যুইচিংয়ের জন্য PIN সেট করুন", "setPIN": "PIN সেট করুন", "skip": "এখন এড়িয়ে যান", "wrongPIN": "ভুল PIN। আবার চেষ্টা করুন।", "continue": "চালিয়ে যান" },
+  "leaderboard": { "title": "লিডারবোর্ড", "rank": "র্যাংক", "student": "শিক্ষার্থী", "watchTime": "দেখার সময়", "score": "স্কোর", "thisMonth": "এই মাসে", "noData": "এখনো কোনো তথ্য নেই। শেখা শুরু করুন!" },
+  "parent": { "title": "অগ্রগতির প্রতিবেদন", "lastActive": "শেষ সক্রিয়", "recentScores": "সাম্প্রতিক স্কোর", "subjectProgress": "বিষয় অগ্রগতি", "noData": "এখনো কোনো তথ্য নেই।" },
+  "teacher": { "dashboard": "শিক্ষক ড্যাশবোর্ড", "uploadVideo": "ভিডিও আপলোড", "students": "শিক্ষার্থীরা", "analytics": "বিশ্লেষণ", "recordFeedback": "মতামত রেকর্ড করুন", "recording": "রেকর্ড হচ্ছে...", "stopRecording": "রেকর্ডিং বন্ধ করুন", "saveFeedback": "মতামত সংরক্ষণ করুন", "saving": "সংরক্ষণ হচ্ছে...", "playback": "পূর্বরূপ", "curriculumAlignment": "পাঠ্যক্রম (ঐচ্ছিক)", "board": "বোর্ড", "class": "শ্রেণী", "chapter": "অধ্যায়" },
+  "gamification": {
+    "panelLoading": "গেমিফিকেশন লোড হচ্ছে...",
+    "panelError": "এখন গেমিফিকেশন লোড করা যাচ্ছে না।",
+    "learningStreak": "লার্নিং স্ট্রিক",
+    "longest": "সর্বোচ্চ",
+    "leaderboardRank": "লিডারবোর্ড র‍্যাঙ্ক",
+    "outOfStudents": "{{count}} জন শিক্ষার্থীর মধ্যে",
+    "dailyMission": "দৈনিক মিশন",
+    "dailyMissionTitle": "আজ ২০ মিনিট মনোযোগ দিয়ে পড়া সম্পন্ন করুন",
+    "badges": "ব্যাজ",
+    "badge": {
+      "first-steps": { "label": "প্রথম পদক্ষেপ", "description": "আপনার প্রথম পাঠ সম্পন্ন করুন" },
+      "consistency-3": { "label": "৩-দিনের স্ট্রিক", "description": "টানা ৩ দিন শিখুন" },
+      "consistency-7": { "label": "৭-দিনের স্ট্রিক", "description": "টানা ৭ দিন শিখুন" },
+      "focus-learner": { "label": "ফোকাস লার্নার", "description": "আজ অন্তত ২০ মিনিট পড়ুন" }
+    },
+    "streakMilestone3": "🔥 ৩ দিনের স্ট্রিক! চালিয়ে যান!",
+    "streakMilestone7": "🔥🔥 দারুণ! ৭ দিনের স্ট্রিক!",
+    "streakMilestone30": "🏆 অসাধারণ! ৩০ দিনের স্ট্রিক!"
+  },
+  "common": { "loading": "লোড হচ্ছে...", "error": "কিছু একটা ভুল হয়েছে", "retry": "আবার চেষ্টা করুন", "cancel": "বাতিল", "save": "সংরক্ষণ করুন", "close": "বন্ধ করুন", "back": "পেছনে", "next": "পরবর্তী", "minutes": "মিনিট", "hours": "ঘণ্টা", "days": "দিন", "available_offline": "অফলাইনে পাওয়া যায়", "low_bandwidth_friendly": "কম ব্যান্ডউইথ বান্ধব" }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.local-mongo-data/
+*.log
+.env
+.cache/
+dist/
+build/

@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Persist Test",
+    "email": "persist.test.1776792747@example.com",
+    "passwordHash": "$2a$12$rkV5Up59jkTph9fw9.r6Ven17nm0LXm.9Aqr3/IZazYF2X.jooTqq",
+    "role": "student",
+    "grade": "8",
+    "schoolName": "Demo School",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac370"
+  },
+  {
+    "name": "shrey",
+    "email": "shrey@gmaill.com",
+    "passwordHash": "$2a$12$WMsNt4ehsnlXS5aLTVL1D.G4j7Ux/TYS7F2PGPvpTisb02cNSXNG2",
+    "role": "student",
+    "grade": "2",
+    "schoolName": "srm",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac37f"
+  },
+  {
+    "name": "shreyash",
+    "email": "shreyash@gmail.com",
+    "passwordHash": "$2a$12$4kOEvlgSPG2/DbbqUCdgEuyzI9dEcRuPgxcRZ0vMK437a2oxVm5Pm",
+    "role": "teacher",
+    "grade": "",
+    "schoolName": "srm",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac384"
+  },
+  {
+    "name": "shrey",
+    "email": "shrey@gmail.com",
+    "passwordHash": "$2a$12$DyZEBFUPu2ff4ZpxTdxCweFGkfcNDVwqpmc.AW/VAq/SRGA.fOns6",
+    "role": "student",
+    "grade": "2",
+    "schoolName": "srm",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac388"
+  },
+  {
+    "name": "Teacher Transcode",
+    "email": "teacher.transcode.1776811510@example.com",
+    "passwordHash": "$2a$12$n6Q3vKPRb2DROLVmiXap7Odn.gr4MF0UwpdSh3HB0r.ALPAa6EarG",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac38c"
+  },
+  {
+    "name": "Teacher Fix",
+    "email": "teacher.fix.1776811909@example.com",
+    "passwordHash": "$2a$12$hQdnd25cV3h9MiS5E.RNGeU98R1zJOOD8mNV3Obbr1mRHH9gBVj/O",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac390"
+  },
+  {
+    "name": "Teacher Fix",
+    "email": "teacher.fix.1776811920@example.com",
+    "passwordHash": "$2a$12$CWN64riVpk4XbOQM6t00c.J6JP5sAxomQHa/cXJXuI.rObeQGADoC",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac394"
+  },
+  {
+    "name": "Teacher Restore",
+    "email": "teacher.restore.1776811994@example.com",
+    "passwordHash": "$2a$12$B9bRow0WxzIe9KpHidLVgO0dKEpMY6ga0pe89yIf1O61Sm4qNPp3u",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac398"
+  },
+  {
+    "name": "Teacher AudioFix",
+    "email": "teacher.audiofix.1776812613@example.com",
+    "passwordHash": "$2a$12$qP8/gFzbjv/EsR8z4Axzy.7TTD43.jRlkelZeQuUHJ0bp2jPPYDWq",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac39c"
+  },
+  {
+    "name": "Teacher Dedupe",
+    "email": "teacher.dedupe.1776813180@example.com",
+    "passwordHash": "$2a$12$PkKRFIREZRXtMZc00cHZ0Ohx8QOoi5OPtJ54yRcUuTAM0tVsdQxBu",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac3a0"
+  },
+  {
+    "name": "Teacher Audio",
+    "email": "teacher.audio.1776814902@example.com",
+    "passwordHash": "$2a$12$hXTvWL0L1QqHdRQ/fH.EAulXTOPvJeaOFMw.gdnQEfDsa2jtS1UkO",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac3a4"
+  },
+  {
+    "name": "Teacher Audio",
+    "email": "teacher.audio.1776814914@example.com",
+    "passwordHash": "$2a$12$wVvzXN56M7Dvs1gOlMWtxuWZVuQYeos7ihTqMWyABH8d0FN1kLfpa",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac3a8"
+  },
+  {
+    "name": "Teacher Audio",
+    "email": "teacher.audio.1776814925@example.com",
+    "passwordHash": "$2a$12$yv01Lb30PeOrzmDLyPiKVejKGbo.DtK2NsUHcq0z7wNrqmQ170f6K",
+    "role": "teacher",
+    "schoolName": "Demo",
+    "isActive": true,
+    "id": "69f2343e4ba4901e273ac3ac"
+  }
+]
